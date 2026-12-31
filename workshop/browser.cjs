@@ -3,7 +3,7 @@ const {pathToFileURL} = require('node:url');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 (async () => {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({channel:'chrome'});
   try {
     for (const width of [375,1440]) {
       const p = await browser.newPage({viewport:{width,height:900}});
