@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" width="1100" height="300" role="img" aria-label="ZEUS workshop toolkit. Example batch of ten 500 by 400 millimetre panels, 4320 rubles">
+<defs>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#284044"/></pattern>
+<linearGradient id="steel" x2="1" y2="1"><stop stop-color="#afeec0"/><stop offset="1" stop-color="#4f9b89"/></linearGradient>
+<path id="panel" d="M0 0L212 -78L364 -4L152 74Z"/>
+</defs>
+<rect width="1100" height="300" rx="18" fill="#101b20"/>
+<path fill="url(#grid)" d="M550 0H1100V300H550Z"/>
+<g font-family="Arial, sans-serif" fill="#f3f6eb">
+<text x="44" y="52" font-size="17" letter-spacing="4" fill="#a9efbb">ZEUS  /  WORKSHOP TOOLS</text>
+<text x="40" y="130" font-weight="700" font-size="64">Quote a batch.</text>
+<text x="43" y="180" font-size="27">Laser cutting + powder coating</text>
+<text x="44" y="254" font-size="22" fill="#a9efbb">10 parts  ×  432 ₽  =  4,320 ₽</text>
+<g transform="translate(638 130)" fill="#244749" stroke="#8fd3b1" stroke-width="1.6">
+<use href="#panel" y="54"/><use href="#panel" y="48"/><use href="#panel" y="42"/><use href="#panel" y="36"/><use href="#panel" y="30"/><use href="#panel" y="24"/><use href="#panel" y="18"/><use href="#panel" y="12"/><use href="#panel" y="6"/><use href="#panel" fill="url(#steel)"/>
+<path d="M-14 -14L198 -92M-17 -20L-11 -8M195 -98L201 -86M226 -93L378 -19M222 -87L230 -99M374 -13L382 -25" stroke="#e9f4f4"/>
+</g>
+<g font-size="18"><text transform="translate(687 81) rotate(-20)">500 mm</text><text transform="translate(910 50) rotate(26)">400 mm</text></g></g></svg>

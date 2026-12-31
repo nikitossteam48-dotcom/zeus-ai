@@ -11,12 +11,6 @@ const fs = require('node:fs');
       assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth) <= width);
       const amount = async () => (await p.innerText('#total')).replace(/\s/g,'');
       assert.ok((await amount()).startsWith('4320'));
-      if (process.env.CAPTURE_DEMO) {
-        const image = await p.screenshot({fullPage:true});
-        fs.writeFileSync('demo-'+width+'.png',image);
-        for (const piece of image.toString('base64').match(/.{1,4096}/g))
-          console.log('DEMO'+width+' '+piece);
-      }
       await p.uncheck('#laser');
       assert.ok((await amount()).startsWith('2880'));
       await p.uncheck('#powder');

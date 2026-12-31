@@ -8,3 +8,9 @@ assert.equal(estimate({...v,laser:false}).total,2880);
 assert.equal(estimate({...v,minimum:5000}).unit,500);
 assert.equal(estimate({...v,area:1,layers:2}).coat,6200);
 assert.throws(()=>estimate({...v,qty:0}),RangeError);
+
+// Scenarios in docs/order.ru.md
+assert.equal(estimate({...v,stock:0}).total,3120);
+assert.equal(estimate({...v,laser:false,stock:0}).total,1680);
+assert.equal(estimate({...v,layers:2}).total,5760);
+assert.equal(estimate({...v,area:0.35}).surface,3.5);

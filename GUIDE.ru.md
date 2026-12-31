@@ -1,4 +1,10 @@
+![Расчёт партии панелей](docs/cover.svg)
+
 # ZEUS для цеха
+
+[Заказ по шагам и пять вариантов цены](docs/order.ru.md) · [Схема модулей](docs/architecture.md) · [Экран телефона](docs/mobile.png) · [English](README.md)
+
+![Калькулятор резки и покраски](docs/desktop.png)
 
 ## Рассчитать партию
 
