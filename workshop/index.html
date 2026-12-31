@@ -1,0 +1,19 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZEUS · Расчёт заказа</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101718;color:#f5f4ed;font:16px system-ui}main{max-width:980px;padding:24px;margin:auto}header,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+b,small{color:#a7e9bc;letter-spacing:2px}h1{font-size:clamp(28px,5vw,46px);margin:24px 0 6px}p,label{color:#b6c4c6;font-size:14px}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:16px;margin:20px 0}
+fieldset,article{margin:0;border:1px solid #384343;border-radius:16px;background:#1a2426;padding:20px;min-width:0}legend{padding:0 6px;font-weight:bold}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}input,button{font:inherit;color:inherit;background:#101718;border:1px solid #455355;border-radius:8px;padding:10px}input[type=number]{display:block;width:100%;margin-top:5px;font-size:16px;color:white}button{cursor:pointer}button.primary,article{background:#b4edaf;color:#102619}output{font-weight:bold;font-size:26px}article{margin:18px 0}article p{color:#163d28}input:invalid{border-color:coral}label{min-width:0}input[type=checkbox]{accent-color:#b4edaf}
+@media print{body,main,fieldset,article,input[type=number],label,p{background:white;color:black}button,footer{display:none}section{grid-template-columns:1fr 1fr}}
+</style>
+<main><header><b>ZEUS / ЦЕХ</b><button id="reset">Сбросить пример</button></header>
+<h1>Расчёт заказа</h1><p>Все ставки условные. Размеры и длина реза указаны на одну деталь. Настрой свои значения перед расчётом.</p>
+<form id="quote"><fieldset><legend>01 · Партия</legend><div class="grid" id="batch"></div></fieldset>
+<section><fieldset><legend><input type="checkbox" id="laser" checked> 02 · Лазерная резка</legend><div class="grid" id="cut"></div></fieldset>
+<fieldset><legend><input type="checkbox" id="powder" checked> 03 · Порошковая покраска</legend><div class="grid" id="coat"></div></fieldset></section>
+<fieldset><legend>04 · Условия заказа</legend><div class="grid" id="terms"></div></fieldset></form>
+<article aria-live="polite"><div class="line"><strong>Итого за партию</strong><output id="total"></output></div><p id="details"></p></article>
+<footer><button onclick="print()">Печать / PDF</button><button class="primary" id="save">Скачать расчёт CSV</button></footer>
+<p>Площадь по габаритам учитывает плоские стороны без торцов и вырезов. Для сложной формы задай точную площадь всех окрашиваемых поверхностей одной детали. Наценка применяется к сумме работ и материала до проверки минимального заказа. НДС и доставка отдельно.</p>
+</main><script src="cost.js"></script><script src="ui.js"></script></html>
