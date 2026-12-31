@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+.env*
+*.db
+*.sqlite*
+*.xlsx
+*.csv
+*.tsv
+!examples/demo.csv
+review.json
+report.md
+out/
+.obsidian/

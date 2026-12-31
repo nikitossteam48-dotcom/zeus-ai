@@ -1,0 +1,4 @@
+company,city,segment,opt_out,next_action
+North Workshop,Demo City,Metal,no,Review quote
+Sample Studio,Example Town,Design,yes,Archive
+Test Works,Demo City,=1+1,no,Check source
